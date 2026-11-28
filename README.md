@@ -1,3 +1,7 @@
 # Student Project
 
-A simple Python project for learning Git and GitHub.
+This project is maintained in the feature branch.
+
+## Description
+
+A project for practicing Git branches and collaboration.
