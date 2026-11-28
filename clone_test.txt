@@ -1,0 +1,2 @@
+This file was created in the cloned repository.
+Testing Git operations from a cloned project.
